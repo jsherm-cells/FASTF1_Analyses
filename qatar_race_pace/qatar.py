@@ -2,8 +2,6 @@ import pandas as pd
 import fastf1
 import fastf1.plotting
 import plotly.express as px
-import seaborn as sns
-from matplotlib import pyplot as plt
 import streamlit as st
 
 fastf1.plotting.setup_mpl(color_scheme='fastf1')
