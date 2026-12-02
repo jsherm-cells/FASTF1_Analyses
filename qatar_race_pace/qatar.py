@@ -11,7 +11,7 @@ fastf1.plotting.setup_mpl(color_scheme='fastf1')
 race = fastf1.get_session(2026, 'Qatar', 'R')
 race.load()
 
-top_ten = race.drivers[:10]
+top_ten = race.drivers[:11]
 
 laps = race.laps.pick_drivers(top_ten).pick_quicklaps()
 laps = laps.reset_index()
@@ -22,33 +22,6 @@ fig, ax = plt.subplots(figsize=(10,5))
 
 laps['LapTimeSeconds'] = laps['LapTime'].dt.total_seconds()
 
-sns.violinplot(
-    data=laps,
-    x='Driver',
-    y='LapTimeSeconds',
-    hue='Driver',
-    inner=None,
-    order=finishing_order,
-    palette=fastf1.plotting.get_driver_color_mapping(session=race),
-)
-
-sns.swarmplot(
-    data=laps,
-    x='Driver',
-    y='LapTimeSeconds',
-    order=finishing_order,
-    hue='Compound',
-    palette=fastf1.plotting.get_compound_mapping(session=race),
-    linewidth=0,
-    size=4,
-)
-
-ax.set_xlabel('Driver')
-ax.set_ylabel('Lap Times (s)')
-plt.suptitle('2026 Qatar Gran Prix Lap Time Distrobution')
-sns.despine(left=True, bottom=True)
-
-plt.tight_layout()
 
 team_order = (
     laps[['Team', 'LapTimeSeconds']]
@@ -81,7 +54,7 @@ violin = px.violin(
     y='LapTimeSeconds',
     color='Driver',
     color_discrete_map=driver_colors,
-    title='2026 Top Ten Lap Time Distrobution',
+    title='2026 Top Ten Lap Time Distribution',
     labels={'Driver': 'Drivers', 'LapTimeSeconds': 'Lap Time (s)'},
     violinmode='overlay',
     template='plotly_dark',
@@ -110,7 +83,7 @@ line = px.line(
     color='Driver',
     color_discrete_map=driver_colors,
     template='plotly_dark',
-    title='Lap times (s) over the race',
+    title='Lap Time (s) Over The Race',
     labels={'LapNumber': 'Lap #', 'LapTimeSeconds': 'Lap Time (s)'},
     line_dash='Driver',
 )
@@ -146,7 +119,7 @@ pos = px.line(
     color='Driver',
     color_discrete_map=driver_colors,
     template='plotly_dark',
-    title = 'Position over the race',
+    title = 'Position Over The Race',
     labels={'LapNumber': 'Lap #', 'Position': 'Position'},
 )
 
