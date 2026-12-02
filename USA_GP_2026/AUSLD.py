@@ -128,6 +128,8 @@ strat = px.bar(
     hover_data=['StartLap', 'EndLap']
 )
 
+
+
 st.set_page_config(layout='wide')
 st.title('2026 United States Grand Prix Top 5 Finishers Analysis')
 st.header('By: Jake Sherman')
