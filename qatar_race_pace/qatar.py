@@ -139,6 +139,17 @@ strat = px.bar(
     hover_data=['StartLap', 'EndLap']
 )
 
+pos = px.line(
+    laps,
+    x='LapNumber',
+    y='Position',
+    color='Driver',
+    color_discrete_map=driver_colors,
+    template='plotly_dark',
+    title = 'Position over the race',
+    labels={'LapNumber': 'Lap #', 'Position': 'Position'},
+)
+
 st.set_page_config(layout='wide')
 st.title('2026 Qatar Grand Prix Pace Analysis')
 st.header('By: Jake Sherman')
@@ -148,3 +159,4 @@ st.plotly_chart(violin, width='stretch')
 st.plotly_chart(strat, width='stretch')
 st.plotly_chart(line, width='stretch')
 st.plotly_chart(fig, width='stretch')
+st.plotly_chart(pos, width='stretch')
