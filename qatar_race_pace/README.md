@@ -18,7 +18,7 @@ ANT was the clear-cut fastest man on track this weekend. After fighting RUS for 
 
 ## George Russell
 
-In his own words, this race summed up his season. After blisteringly fast pace in qualifying, RUS was hit with damage on lap 2. Following an incident involving the two Racing Bulls, he ended up with pieces of polyethylene signage, and a **huge** chunk of Arvid Lindblad's front wing, lodged in his floor.
+In his own words, this race summed up his season. After a blisteringly fast pace in qualifying, RUS was hit with damage on lap 2. Following an incident involving the two Racing Bulls, he ended up with pieces of polyethylene signage, and a **huge** chunk of Arvid Lindblad's front wing lodged in his floor.
 
 ![Debris stuck on Russell's floor after the race](vis/the-debris-stuck-on-russells-floor-post-race-v0-3mgua5s1cl4i1.webp)
 
@@ -33,7 +33,7 @@ McLaren had the second-quickest pace in the field, but they got there differentl
 
 The McLarens were split by the Red Bulls at the start, and Lando Norris (NOR) had a terrible launch that dropped him to twelfth within the first 15 laps. All four cars made their first stop on lap 11 and settled onto the hard tyre. McLaren gained some ground when Isack Hadjar (HAD) went off track, damaging his front wing and spraying gravel onto Max Verstappen's (VER) car.
 
-The decisive moment came in the second round of stops. VER pitted first, on lap 31, for fresh hards. McLaren reacted later and fitted new mediums, bringing in Oscar Piastri (PIA) on lap 33 and NOR on lap 38, with the two coming out either side of VER on his already warmed-up hards. The gamble worked for a few laps: NOR and PIA were lapping faster than VER. Then the degradation hit hard. By lap 45, 12 laps into PIA's final stint and 7 into NOR's, both McLarens were slower than VER. Fortunately for them, the damage VER picked up early in the race, combined with how hard it is to pass at Lusail, let PIA hold him off to secure P3.
+The decisive moment came in the second round of stops. VER pitted first, on lap 31, for fresh hards. McLaren reacted later and fitted new mediums, bringing in Oscar Piastri (PIA) on lap 33 and NOR on lap 38, with the two coming out either side of VER on his already warmed-up hards. The gamble worked for a few laps: NOR and PIA were lapping faster than VER. Then the degradation hit hard. By lap 45, 12 laps into PIA's final stint and 7 into NOR's, both McLarens were slower than VER. Fortunately for them, the damage VER picked up early in the race, combined with how hard it is to pass at Qatar, let PIA hold him off to secure P3.
 
 ## Bortoleto vs. Bearman
 
