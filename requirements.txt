@@ -1,6 +1,9 @@
 fastf1==3.9.2
 pandas==2.3.3
+numpy==2.5.5
+matplotlib==3.11.2
+seaborn==0.13.2
 plotly==5.24.1
 streamlit==1.67.0
 scikit-learn==1.9.1
-statsmodels
+statsmodels==0.15.0
