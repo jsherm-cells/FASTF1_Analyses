@@ -37,6 +37,27 @@ with st.expander('Show stint table'):
     st.dataframe(stints, hide_index=True)
 
 st.subheader('Analysis')
-st.markdown('my analysis')
+st.markdown(
+    '''
+As in the other two visuals, the top five split into two groups. The Mercedes pair and VER
+ran a two-stop (soft–medium–soft), while the McLarens ran a one-stop (soft–medium). The
+two-stop was the faster strategy and carried VER to the win, although PIA's one-stop was
+enough to split VER and ANT.
+
+The soft, normally the faster tyre with higher degradation, turned out to be the more
+dependable tyre in this race, with strong pace and manageable wear. The McLarens showed how
+well it held up in their opening stints, running their softs for 31 (NOR) and 34 (PIA) laps
+(Lap Time Lines, laps 1–34), and ANT finished the race on a 27-lap soft stint (laps 32–58).
+The medium was solid, but not over a long stint. The Mercedes pair and VER used it for
+shorter stints, and even those faded towards the end (Lap Time Lines: VER laps 15–34, ANT laps
+16–31, RUS laps 20–32). NOR's 27-lap medium stint shows what happens when it's pushed further,
+falling away from lap 50 onwards (Lap Time Lines, laps 50–58).
+An interesting question is whether PIA would have been better off stopping earlier, like NOR.
+An earlier stop could have given him track position, but the data suggests his later stop
+helped him. His mediums were three laps younger than NOR's at the finish (24 laps vs. 27).
+Had he pitted as early as NOR, he could have faced the same late degradation and been even
+more exposed to VER in the closing laps.
+'''
+)
 
     

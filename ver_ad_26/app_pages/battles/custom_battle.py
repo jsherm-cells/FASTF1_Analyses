@@ -20,7 +20,7 @@ if len(chosen) < 2:
 
 tele = get_lap_telemetry(chosen, lap_number)
 found = list(tele['Driver'].unique()) if not tele.empty else []
-missing = [d for d in chosen if d in found]
+missing = [d for d in chosen if d not in found]
 if missing: 
     st.warning(f"No telemtry on lap {lap_number} for: {','.join(missing)}")
 drivers = [d for d in chosen if d in found]

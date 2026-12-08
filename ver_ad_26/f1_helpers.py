@@ -14,18 +14,18 @@ def load_race():
     race.load()
     return race
 
-@st.cache_resource
+@st.cache_resource(show_spinner='Loading circuint info...')
 def get_circuit_info():
     return load_race().get_circuit_info()
 
-@st.cache_resource
+@st.cache_resource(show_spinner='Loading driver coloring...')
 def get_colors():
     race = load_race()
     driver_colors = fastf1.plotting.get_driver_color_mapping(session=race)
     compound_colors = fastf1.plotting.get_compound_mapping(session=race)
     return driver_colors, compound_colors
 
-@st.cache_resource
+@st.cache_resource(show_spinner='Loading top five driver data...')
 def get_top5_laps():
     race = load_race()
     top_5 = race.drivers[:5]
@@ -33,7 +33,7 @@ def get_top5_laps():
     laps['LapTimeSeconds'] = laps['LapTime'].dt.total_seconds()
     return laps
 
-@st.cache_data(show_spinner='Loading telemetry...')
+@st.cache_data(show_spinner= 'Loading telemetry data...')
 def get_lap_telemetry(drivers, lap_number):
     """Your f1_tele loop, for any drivers on any lap."""
     race = load_race()
@@ -132,18 +132,44 @@ def telemetry_chart(tele, channel):
     fig.update_layout(hovermode='x unified')
     return fig
 
+def position_chart(ref_drv, cmp_drv):
+    race = load_race()
+    laps = race.laps
+    battle = laps[laps['Driver'].isin([ref_drv, cmp_drv])]
+    fig = px.line(
+        battle,
+        x='LapNumber',
+        y='Position',
+        color='Driver',
+        color_discrete_map=pick_colors([ref_drv, cmp_drv]),
+        labels={'Position': 'Position', 'LapNumber': 'Lap #'},
+        title='Position Changes Over Lap'
+    )
+    fig.update_yaxes(autorange='reversed')
+    return fig 
+
 def show_telemetry_tabs(tele):
     channels = {'Speed': 'Speed', 'Throttle': 'Throttle', 'Brake': 'Brake', 'Gear': 'nGear', 'RPM': 'RPM'}
-    tabs = st.tabs(list(channels.keys()))
+    tabs = st.tabs(list(channels.keys()) + ['Position'])
     for tab, column in zip(tabs, channels.values()):
         with tab:
             st.plotly_chart(telemetry_chart(tele, column))
+    with tabs[-1]:
+            ref_drv, cmp_drv = tele['Driver'].unique()[:2]
+            st.plotly_chart(position_chart(ref_drv, cmp_drv))
+
+def lap_time_gap(ref_drv, cmp_drv, lap_number):
+    laps = load_race().laps
+    rows = laps[laps['LapNumber'] == lap_number].pick_drivers([ref_drv, cmp_drv])
+    times = rows.set_index('Driver')['LapTime'].dt.total_seconds()
+    return times[cmp_drv] - times[ref_drv]
 
 def show_battle(ref_drv, cmp_drv, lap_number, analysis):
     st.title(f'{ref_drv} vs. {cmp_drv}')
     st.caption(f'Lap {lap_number}')
     tele = get_lap_telemetry([ref_drv, cmp_drv], lap_number)
-    fig, final_gap = delta_track_map(tele, ref_drv, cmp_drv, lap_number)
+    fig, _ = delta_track_map(tele, ref_drv, cmp_drv, lap_number)
+    final_gap = lap_time_gap(ref_drv, cmp_drv, lap_number)
 
     left, mid, right = st.columns([1, 3, 1])
     with mid:
