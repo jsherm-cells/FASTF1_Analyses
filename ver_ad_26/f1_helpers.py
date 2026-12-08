@@ -7,6 +7,13 @@ import matplotlib.pyplot as plt
 import streamlit as st
 from matplotlib.collections import LineCollection
 from matplotlib.lines import Line2D
+from pathlib import Path
+
+
+CACHE_DIR = Path(__file__).parent / 'fastf1_cache'
+fastf1.Cache.configure(cache_dir=str(CACHE_DIR))
+
+fastf1.Cache.offline_mode(True)
 
 @st.cache_resource(show_spinner='Loading race data from FastF1...')
 def load_race():
