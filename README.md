@@ -4,7 +4,7 @@ Personal project I am pursuing to increase my knowledge of python and data analy
 
 ## Analyses
 
-| Analysis | Question | Dashboard |
+| Analysis | Purpose | Dashboard |
 |---|---|---|
 | [USA Grand Prix Analysis](USA_GP_2026/) | What performance factors separated the top 5 finishers? | Coming Soon |
 | [Mexico Grand Prix Battle Analysis](MEXICO26_FERRARI_BATTLE/) | Who deserved to win this battle? Was it worth it or did it ruin the Ferrari's race? | Coming Soon |
@@ -12,15 +12,8 @@ Personal project I am pursuing to increase my knowledge of python and data analy
 | [Las Vegas Strip Straight Super Clipping Analysis](LV_SC_COMP/) | How was super clipping affected car performance on the Las Vegas Strip Straight? | Coming Soon |
 | [Brazil Podium Prediction](BRAZIL_26_PRED/) | Using HistGradientBoostingClassifier to predict the podium finishers of the 2026 Brazilian Gran Prix | N/A |
 | [Qatar Grand Prix Race Pace Analysis](qatar_race_pace/) | Who had the race pace in Qatar, and how did strategy decide the McLaren vs. Red Bull and Bortoleto vs. Bearman battles? | Coming Soon |
+| [Mega Max Analysis](ver_ad_26/) | General analysis for top 5 finishers with critical battle analysis. | Coming Soon |
 
-## Run it locally
-
-```bash
-git clone https://github.com/jsherm-cells/FASTF1_Analyses
-cd FASTF1_Analyses
-pip install -r requirements.txt
-streamlit run [gp_folder]/[app].py
-```
 
 ## Built with
 
@@ -28,6 +21,9 @@ streamlit run [gp_folder]/[app].py
 - [pandas](https://pandas.pydata.org): data analysis
 - [Plotly Express](https://plotly.com/python/plotly-express/): interactive charts
 - [Streamlit](https://streamlit.io): interactive dashboard
+- [scikit-learn](https://scikit-learn.org/stable/): machine learning
+- [Matplotlib](https://matplotlib.org/): visualizations
+- [NumPy](https://numpy.org/): mathematical functions
 
 ## Data and acknowledgements
 
