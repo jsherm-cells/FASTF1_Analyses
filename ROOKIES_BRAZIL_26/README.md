@@ -6,7 +6,7 @@ A Formula 1 race weekend consists of multiple sessions: three practice sessions 
 
 ## Lap Distribution
 
-![Lap Distribution on Tyre Compound](Visuals/lap-distrobution-on-tyre-compound.png)
+![Lap Distribution on Tyre Compound](Visuals/lap-distribution-on-tyre-compound.png)
 
 This graph shows the distribution of the laps done across the session, as well as which compound each lap was done on. The first thing I want to touch on is the shape of the distribution. Using NOR as a baseline, we can see who compares in terms of consistency and alignment with a practice program. NOR has a group of fast laps at the bottom, and the prep laps appear at a range of slower lap times above the grouped laps. This is reflected in two of the rookies, CAM and HER.
 
@@ -20,7 +20,7 @@ The other drivers’ distributions are all over the place: some have varied grou
 
 ![Long Runs](Visuals/long-runs.png)
 
-What I stated earlier about some drivers’ abilities being closer to those of full-time drivers is reflected in this graph as well. NOR’s long run consists of consistent lap times that end with a slower lap, and HER and CAM reflect this shape.
+What I stated earlier about some drivers’ abilities being closer to those of full-time drivers is reflected in this graph as well. NOR’s long run consists of consistent lap times that end with a slower lap (a cooldown lap), and HER and CAM reflect this shape.
 
 The other drivers’ long runs are much more random. Going from one fast lap to one slow lap, we may not be looking at actual long runs, but at a different program than the one NOR, HER, and CAM are running.
 

@@ -4,7 +4,7 @@
 
 Lewis Hamilton (HAM) started on pole with Charles Leclerc (LEC) third and Max Verstappen (VER) fifth on mediums. The battle happened on lap 1, mainly through Turns 1–6, and the stewards only noted it on lap 3.
 
-Before the race the stewards issued [Document 54](2026%20Mexico%20City%20Grand%20Prix%20-%20Communication%20from%20the%20Stewards.pdf), explaining how they would apply the driving standards on lap 1 and the first lap after any restart. In Turns 1–3 and 4–6, every car counts as both attacking and defending. A car that leaves the track there and keeps its position may be judged to have gained a lasting advantage. It avoids that by giving the place back by Turn 4 (if it left at T1–3) or Turn 12 (if it left at T4–6). Ferrari gave no team orders [add a source], so the two drivers were free to race.
+Before the race the stewards issued [Document 54](2026%20Mexico%20City%20Grand%20Prix%20-%20Communication%20from%20the%20Stewards.pdf), explaining how they would apply the driving standards on lap 1 and the first lap after any restart. In Turns 1–3 and 4–6, every car counts as both attacking and defending. A car that leaves the track there and keeps its position may be judged to have gained a lasting advantage. It avoids that by giving the place back by Turn 4 (if it left at T1–3) or Turn 12 (if it left at T4–6). Ferrari gave no team orders, so the two drivers were free to race.
 
 LEC left the track at Turn 4, so he had until Turn 12 to give the place back to HAM. He was still ahead at T12, and the stewards gave him a 5-second time penalty for leaving the track and gaining an advantage. By the end of lap 1 the order was LEC, VER, HAM, so HAM had gone from pole to third.
 
