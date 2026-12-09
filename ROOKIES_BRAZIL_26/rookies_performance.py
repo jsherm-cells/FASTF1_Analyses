@@ -3,6 +3,12 @@ import plotly.express as px
 import fastf1
 import fastf1.plotting
 import streamlit as st
+from pathlib import Path
+
+
+CACHE_DIR = Path(__file__).parent / 'fastf1_cache'
+fastf1.Cache.configure(cache_dir=str(CACHE_DIR))
+fastf1.Cache.offline_mode(True)
 
 prac = fastf1.get_session(2026, 'Brazil', 'FP1')
 prac.load()

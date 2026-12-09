@@ -3,10 +3,12 @@ import plotly.express as px
 import fastf1
 import fastf1.plotting
 import streamlit as st
-import os
-import getpass
-import sys
-import subprocess
+from pathlib import Path
+
+
+CACHE_DIR = Path(__file__).parent / 'fastf1_cache'
+fastf1.Cache.configure(cache_dir=str(CACHE_DIR))
+fastf1.Cache.offline_mode(True)
 
 race = fastf1.get_session(2026, 'United States Grand Prix', 'R')
 race.load()

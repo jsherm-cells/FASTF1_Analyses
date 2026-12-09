@@ -3,6 +3,12 @@ import fastf1
 import fastf1.plotting
 import plotly.express as px
 import streamlit as st
+from pathlib import Path
+
+
+CACHE_DIR = Path(__file__).parent / 'fastf1_cache'
+fastf1.Cache.configure(cache_dir=str(CACHE_DIR))
+fastf1.Cache.offline_mode(True)
 
 fastf1.plotting.setup_mpl(color_scheme='fastf1')
 
