@@ -22,7 +22,6 @@ laps = laps.reset_index()
 
 finishing_order = [race.get_driver(i)['Abbreviation'] for i in top_ten]
 
-fig, ax = plt.subplots(figsize=(10,5))
 
 laps['LapTimeSeconds'] = laps['LapTime'].dt.total_seconds()
 
