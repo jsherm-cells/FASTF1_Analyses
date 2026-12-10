@@ -20,7 +20,7 @@ The other drivers’ distributions are all over the place: some have varied grou
 
 ![Long Runs](Visuals/long-runs.png)
 
-What I stated earlier about some drivers’ abilities being closer to those of full-time drivers is reflected in this graph as well. NOR’s long run consists of consistent lap times that end with a slower lap (a cooldown lap), and HER and CAM reflect this shape.
+What I stated earlier about some drivers’ abilities being closer to those of full-time drivers is reflected in this graph as well. NOR’s long run contains of consistent lap times that end with a slower lap (a cooldown lap), and HER and CAM reflect this shape.
 
 The other drivers’ long runs are much more random. Going from one fast lap to one slow lap, we may not be looking at actual long runs, but at a different program than the one NOR, HER, and CAM are running.
 
